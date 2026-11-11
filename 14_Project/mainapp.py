@@ -53,5 +53,5 @@ try:
         st.info("API 데이터를 가져오지 못했습니다.")
 
 except Exception as e:
-    st.error("데이터를 처리하는 중 문제가 발생했습니다.")
+    st.error("오류가 발생했습니다.")
     print(f"에러 메시지: {e}")
